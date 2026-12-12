@@ -108,24 +108,7 @@ void kol_vo_teploty_126() {
 	printf("\n");
 }
 
-void ipoteka_127() {
-	float monthly_payment, loan_term, loan_amount, overpayment;
-	printf("Введите ежемесячный платёж(руб.): ");
-	scanf_s("%f", &monthly_payment);
-	printf("\n");
 
-	printf("Введите срок кредита(в месяцах): ");
-	scanf_s("%f", &loan_term);
-	printf("\n");
-
-	printf("Введите сумму кредита(руб.): ");
-	scanf_s("%f", &loan_amount);
-	printf("\n");
-
-	overpayment = (monthly_payment * loan_term) - loan_amount;
-
-	printf("Переплата за данный кредит составит: %.2f\n", overpayment);
-}
 
 void main() {
 	SetConsoleCP(65001);
